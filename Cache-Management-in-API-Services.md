@@ -1,0 +1,1 @@
+Cache management in API Services let's you define how a DreamFace API Service will cache the result of its related API call.
