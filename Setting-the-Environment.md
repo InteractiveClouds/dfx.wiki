@@ -95,6 +95,19 @@ dfx.init({
     }).start();
 </pre>
 <br>
+7) Finally you can run development with command
+<br>
+<pre>
+node /work/run_scripts/run_dev.js
+</pre>
+<br> 
+
+then you can run deployment with command
+<br>
+<pre>
+node /work/run_scripts/run_dep.js
+</pre>
+<br> 
 
 
  
