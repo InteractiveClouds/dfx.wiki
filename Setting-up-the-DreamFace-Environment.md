@@ -16,7 +16,7 @@ cd dfx
 </pre>
 2. Clone "dfx" from repository (https://github.com/InteractiveClouds/dfx)
 <pre>
-git clone git@github.com:InteractiveClouds/dfx.git .
+git clone [git@github.com:InteractiveClouds/dfx.git](git@github.com:InteractiveClouds/dfx.git) .
 </pre>
 3. Master branch is used for official releases. To work with the latest, switch to "dev" branch, then npm install dependencies and run grunt tasks
 <pre>
