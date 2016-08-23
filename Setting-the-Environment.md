@@ -1,6 +1,6 @@
-Setup process is following:<br>
-Let's say we want to install dfx to "work" folder in the root of file system.<br>
-1) You need to create "/work/src/dfx" folder structure.
+DFX's settings are required to setup your environment (dev/dep):<br>
+DFX is working with several folders in which it will store elements such as authentication key, templates, builds, etc. A typical configuration is to dedicate a shared folder containing all required folders. For example, you can create a folder called "work" located in the root of the file system.<br><br>
+1) Create "/work/src/dfx" folder structure
 <br>
 <pre>
 cd /
@@ -12,13 +12,13 @@ mkdir dfx
 cd dfx
 </pre>
 <br>
-2) You should to clone "dfx" from repository (https://github.com/InteractiveClouds/dfx)
+2) Clone "dfx" from repository (https://github.com/InteractiveClouds/dfx)
 <br>
 <pre>
 git clone git@github.com:InteractiveClouds/dfx.git .
 </pre>
 <br>
-3) You should to switch to "dev" branch, install node_modules and run grunt tasks.
+3) Master branch is used for official releases. To work with the latest, switch to "dev" branch, then npm install dependencies and run grunt tasks
 <br>
 <pre>
 git checkout dev
@@ -26,7 +26,7 @@ npm install
 grunt build
 </pre>
 <br>
-4) You need to create "/work/tmp" folder and "tmp","temp","deploy","resources","app_builds" and "app_fsdb" folders inside.
+4) Create "/work/tmp" folder and then "tmp","temp","deploy","resources","app_builds" and "app_fsdb" as sub-folders
 <br>
 <pre>
 cd /work
@@ -40,14 +40,14 @@ mkdir app_builds
 mkdir app_fsdb
 </pre>
 <br>
-5) You need to create "/work/run_scripts" folder.
+5) Create "/work/run_scripts" folder.
 <br>
 <pre>
 cd /work
 mkdir run_scripts
 </pre>
 <br>
-6) You need to create two files "run_dev.js" and "run_dep.js" and put it to "/work/run_scripts" folder:
+6) To setup the development and the deployment environments using the same codebase, create "run_dev.js" and "run_dep.js" in the newly created "/work/run_scripts" folder:
 <br>
 <pre>
 cd /work/run_scripts
@@ -56,7 +56,7 @@ touch run_dep.js
 </pre>
 <br>
 
-with following content of "run_dev.js"
+with following content for "run_dev.js"
 <br>
 <pre>
 var dfx = require('../src/dfx');
@@ -78,7 +78,7 @@ dfx.init({
 }).start()
 </pre>
 <br>
-with following content of run_dep.js
+with following content for run_dep.js
 <br>
 <pre>
 var dfx = require('../src/dfx');
@@ -95,7 +95,8 @@ dfx.init({
     }).start();
 </pre>
 <br>
-7) Finally you can run development with command
+7) Run DFX development/deployment
+Run the development server with the following command
 <br>
 <pre>
 node /work/run_scripts/run_dev.js
