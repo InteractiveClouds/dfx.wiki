@@ -91,3 +91,5 @@ node /work/run_scripts/run_dev.js
 <pre>
 node /work/run_scripts/run_dep.js
 </pre>
+
+See Also: [Setting up DreamFace Compiler](https://github.com/InteractiveClouds/dfc/wiki/Setting-up-the-DreamFace-Compiler)
