@@ -26,10 +26,10 @@ npm install<br>
 grunt build<br>
 </pre>
 <br>
-4) You need to create "tmp" folder and "tmp","temp","deploy","resources","app_builds" and "app_fsdb" folders inside.
+4) You need to create "/work/tmp" folder and "tmp","temp","deploy","resources","app_builds" and "app_fsdb" folders inside.
 <br>
 <pre>
-cd /work/src/dfx<br>
+cd /work<br>
 mkdir tmp<br>
 cd tmp<br>
 mkdir tmp<br>
