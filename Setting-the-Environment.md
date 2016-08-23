@@ -4,11 +4,25 @@ Let's say you have a folder "work" in the root of your file system. You can sele
 <br>
 <pre>
 cd /<br>
-sudo mkdir work<br>
+mkdir work<br>
 cd work<br>
-sudo mkdir src<br>
+mkdir src<br>
 cd src<br>
-sudo mkdir dfx<br>
+mkdir dfx<br>
+cd dfx<br>
 </pre>
 <br>
 2) You should to clone "dfx" from repository (https://github.com/InteractiveClouds/dfx)
+<br>
+<pre>
+git clone git@github.com:InteractiveClouds/dfx.git .
+</pre>
+<br>
+3) You should to switch to "dev" branch, install node_modules and run grunt tasks.
+<br>
+<pre>
+git checkout dev<br>
+npm install<br>
+grunt build<br>
+</pre>
+<br>
