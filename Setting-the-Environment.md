@@ -59,8 +59,7 @@ touch run_dep.js<br>
 with following content of "run_dev.js"
 <br>
 <pre>
-var path = require('path');
-var dfx = require('./dfx');
+var dfx = require('../src/dfx');
 dfx.init({
     studio_version: 3,
     edition: 'development',
@@ -70,18 +69,14 @@ dfx.init({
     external_server_host: '127.0.0.1',
     external_server_port:  3000,
     server_port: 3000,
-    resources_development_path: '/work_test_new/resources',
-    auth_conf_path : '/work_test_new/.auth.conf',
-    tempDirForTemplates : '/work_test_new/devTemp',
-    tempDir : '/work_test_new/devTmp',
-    app_build_path: '/work_test_new/app_builds',
-    docker_daemon : {
-        useDefaultSettings: true
-    },
+    resources_development_path: '/work/tmp/resources',
+    auth_conf_path : '/work/tmp/.auth.conf',
+    tempDirForTemplates : '/work/tmp/temp',
+    tempDir : '/work/tmp/tmp',
+    app_build_path: '/work/tmp/app_builds',
     enableGracefulShutdown : false
 
-})
-    .start()
+}).start()
 </pre>
 <br>
 
