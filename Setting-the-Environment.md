@@ -92,8 +92,7 @@ dfx.init({
         storage: 'file',
         server_host: '127.0.0.1',
         server_port: 3300
-    })
-    .start();
+    }).start();
 </pre>
 <br>
 
