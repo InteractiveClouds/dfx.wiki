@@ -40,3 +40,50 @@ mkdir app_builds<br>
 mkdir app_fsdb<br>
 </pre>
 <br>
+5) You need to create "/work/run_scripts" folder.
+<br>
+<pre>
+cd /work<br>
+mkdir run_scripts<br>
+</pre>
+<br>
+6) You need to create two files "run_dev.js" and "run_dep.js" and put it to "/work/run_scripts" folder:
+<br>
+<pre>
+cd /work/run_scripts<br>
+touch run_dev.js<br>
+touch run_dep.js<br>
+</pre>
+<br>
+
+with following content of "run_dev.js"
+<br>
+<pre>
+var path = require('path');
+var dfx = require('./dfx');
+dfx.init({
+    studio_version: 3,
+    edition: 'development',
+    storage: 'mongod',
+    deployment_server_host: '127.0.0.1',
+    deployment_server_port: 3300,
+    external_server_host: '127.0.0.1',
+    external_server_port:  3000,
+    server_port: 3000,
+    resources_development_path: '/work_test_new/resources',
+    auth_conf_path : '/work_test_new/.auth.conf',
+    tempDirForTemplates : '/work_test_new/devTemp',
+    tempDir : '/work_test_new/devTmp',
+    app_build_path: '/work_test_new/app_builds',
+    docker_daemon : {
+        useDefaultSettings: true
+    },
+    enableGracefulShutdown : false
+
+})
+    .start()
+</pre>
+<br>
+
+
+ 
