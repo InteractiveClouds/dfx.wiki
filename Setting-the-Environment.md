@@ -2,7 +2,7 @@ Setup process is following:<br>
 Let's say you have a folder "work" in the root of your file system. You can select it with command - cd /work
 1) You need to create "/work/src/dfx" folder structure.
 <br>
-`cd /\n
+`cd //n
  sudo mkdir work\n
  cd work<br>
  sudo mkdir src<br>
