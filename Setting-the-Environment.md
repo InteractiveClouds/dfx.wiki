@@ -90,7 +90,8 @@ dfx.init({
         edition: 'deployment',
         storage: 'file',
         server_host: '127.0.0.1',
-        server_port: 3300
+        server_port: 3300,
+        enableGracefulShutdown : false
     }).start();
 </pre>
 <br>
