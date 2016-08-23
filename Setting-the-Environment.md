@@ -75,7 +75,6 @@ dfx.init({
     tempDir : '/work/tmp/tmp',
     app_build_path: '/work/tmp/app_builds',
     enableGracefulShutdown : false
-
 }).start()
 </pre>
 <br>
