@@ -1,5 +1,5 @@
 Setup process is following:<br>
-Let's say you have a folder "work" in the root of your file system. You can select it with command - cd /work
+Let's say we want to install dfx to "work" folder in the root of file system.
 1) You need to create "/work/src/dfx" folder structure.
 <br>
 <pre>
@@ -24,5 +24,19 @@ git clone git@github.com:InteractiveClouds/dfx.git .
 git checkout dev<br>
 npm install<br>
 grunt build<br>
+</pre>
+<br>
+4) You need to create "tmp" folder and "tmp","temp","deploy","resources","app_builds" and "app_fsdb" folders inside.
+<br>
+<pre>
+cd /work/src/dfx<br>
+mkdir tmp<br>
+cd tmp<br>
+mkdir tmp<br>
+mkdir temp<br>
+mkdir deploy<br>
+mkdir resources<br>
+mkdir app_builds<br>
+mkdir app_fsdb<br>
 </pre>
 <br>
