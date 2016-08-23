@@ -79,6 +79,23 @@ dfx.init({
 }).start()
 </pre>
 <br>
+with following content of run_dep.js
+<br>
+<pre>
+var dfx = require('../src/dfx');
+dfx.init({
+        auth_conf_path : '/work/tmp/.auth.conf',
+        tempDir : '/work/tmp/tmp',
+        deploy_path: '/work/tmp/deploy',
+        fsdb_path: '/work/tmp/app_fsdb',
+        edition: 'deployment',
+        storage: 'file',
+        server_host: '127.0.0.1',
+        server_port: 3300
+    })
+    .start();
+</pre>
+<br>
 
 
  
